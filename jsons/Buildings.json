@@ -30,7 +30,7 @@
 		"cost": 40,
 		"hurryCostModifier": 40,
 		"maintenance": 1,
-		"uniques": ["Destroyed when the city is captured"],
+		"uniques": ["[+1 Faith] <after discovering [Archaeology]>", "Destroyed when the city is captured"],
 	},
 	// Column 1
 	{
@@ -492,7 +492,7 @@
 		"specialistSlots": {"Merchant": 1},
 		"cost": 75,
 		"hurryCostModifier": 25,
-		"uniques": ["[Gold] cost of purchasing [Worker] units [-33]% <in this city>"],
+		"uniques": ["[Gold] cost of purchasing [Worker] units [-33]% <in this city> <before the [Industrial era]>"],
 		"percentStatBonus": {"gold": 25},
 		"requiredTech": "Currency"
 	},
@@ -602,7 +602,7 @@
 		"replaces": "Garden",
 		"faith": 1,
 		"happiness": 2,
-		"uniques": ["[+25]% Great Person generation [in this city]", "[-50]% Unhappiness from [Specialists] [in this city]"],
+		"uniques": ["[+25]% Great Person generation [in this city]", "[25]% Food is carried over after population increases [in this city]", "[-25]% Unhappiness from [Specialists] [in this city]"],
 		"hurryCostModifier": 25,
 		"maintenance": 1,
 		"requiredTech": "Theology"
@@ -907,9 +907,10 @@
 		"uniqueTo": "Germany",
 		"replaces": "Bank",
 		"gold": 2,
-		"specialistSlots": {"Merchant": 1, "Engineer": 1},
+		"specialistSlots": {"Merchant": 1},
 		"hurryCostModifier": 15,
 		"percentStatBonus": {"gold": 25, "production": 10},
+		"uniques": ["[-25]% enemy spy effectiveness [in this city]"],
 		"requiredBuilding": "Market",
 		"requiredTech": "Banking"
 	},
@@ -1133,12 +1134,16 @@
 		"replaces": "Factory",
 		"cost": 360,
 		"production": 4,
-		"science": 4,
-		"percentStatBonus": {"production": 10, "science": 8},
+		"percentStatBonus": {"production": 10},
 		"specialistSlots": {"Engineer": 2},
 		"requiredBuilding": "Workshop",
 		"maintenance": 0,
 		"hurryCostModifier": 0,
+		"uniques": ["[+10]% Production when constructing [Military] units [in this city] <after adopting [United Front]>",
+			"[+8]% [Science] <after adopting [Planned Economy]>",
+			"[-5]% production cost <after adopting [Socialism]>",
+			"[+1 Happiness] <after adopting [Nationalism]>",
+			"[+10]% Production when constructing [Military] buildings [in this city] <after adopting [Communism]>"],
 		"requiredResource": "Coal",
 		"requiredTech": "Industrialization"
 	},
