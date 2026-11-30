@@ -396,7 +396,7 @@
 		"obsoleteTech": "Civil Service",
 		"upgradesTo": "Pikeman",
 		"uniques": ["[+50]% Strength <vs [Mounted] units>", "Impossible to be flank"],
-		"promotions": ["Drill I", "Great Generals I"],
+		"promotions": ["Drill I"],
 		"attackSound": "metalhit"
 	},
 	{
@@ -815,7 +815,7 @@
 		"obsoleteTech": "Military Science",
 		"upgradesTo": "Cavalry",
 		"requiredResource": "Horses",
-		"uniques": ["Can move after attacking","No defensive terrain bonus", "Earn [100]% of the damage done to [City] units as [Gold]"],
+		"uniques": ["Can move after attacking","No defensive terrain bonus", "Earn [50]% of the damage done to [City] units as [Gold]"],
 		"attackSound": "horse"
 	},
 	{
@@ -1341,7 +1341,7 @@
 		"name": "Rurales",
 		"uniqueTo": "Mexico",
 		"replaces": "Cavalry",
-		"unitType": "Ranged Gunpowder", // immune to  anti-cavalry units 
+		"unitType": "Ranged Gunpowder", // immune to anti-cavalry units 
 		"movement": 4,
 		"strength": 30,
 		"rangedStrength": 34,
@@ -1556,7 +1556,7 @@
 		"attackSound": "shot"
 	},
 	{
-		"name": "Red Army Infantry",
+		"name": "Red Army",
 		"uniqueTo": "The Soviets",
 		"replaces": "Infantry",
 		"unitType": "Gunpowder",
@@ -1564,7 +1564,7 @@
 		"strength": 70,
 		"cost": 375,
 		"requiredTech": "Plastics",
-		"promotions": ["Winter Infantry","Comrade"],
+		"promotions": ["Winter Infantry","Great Generals II"],
 		"upgradesTo": "Mechanized Infantry",
 		"obsoleteTech": "Mobile Tactics",
 		"attackSound": "shot"
