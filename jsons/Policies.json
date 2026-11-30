@@ -218,7 +218,9 @@
                 "name": "Honor Complete",
                 "uniques": [
                     "Earn [10]% of killed [Military] unit's [Strength] as [Gold]",
-                    "[+33]% Strength <vs [Mercenary Unit] units>",
+                    "May buy [Barracks] buildings with [Faith] [in all cities in which the majority religion is a major religion]",
+                    "May buy [Armory] buildings with [Faith] [in all cities in which the majority religion is a major religion]",
+                    "May buy [Military Academy] buildings with [Faith] [in all cities in which the majority religion is a major religion]",
                     "Get the leader title of [[leaderName] the Great]"
                 ]
             }
@@ -260,7 +262,7 @@
                 "uniques": [
                     "[Faith] cost of purchasing [Missionary] units [-20]%",
                     "[Faith] cost of purchasing [Inquisitor] units [-20]%",
-                    "Comment [[Great Prophet] Units may enter in Foreign Land without open borders (if [Religious] Victory is enabled)]",
+                    "Comment [[Great Prophet] units may enter in Foreign Land without open borders (if [Religious] Victory is enabled)]",
                     "[Great Prophet] units gain the [Pilgrim] promotion <when [Religious] Victory is enabled> <hidden from users>"
                     ],
                 "row": 1,
@@ -337,7 +339,7 @@
                 "name": "Fine Arts",
                 "uniques": [
                     "[50]% of excess happiness converted to [Culture]",
-                    "[+100]% Production when constructing [Person Guild] buildings [in all cities]",
+                    "[+50]% Production when constructing [Person Guild] buildings [in all cities]",
                     "[-50]% weight to this choice for AI decisions"
                 ],
                 "row": 1,
@@ -471,15 +473,14 @@
         },
         "uniques": ["[+1] Movement <for [Water] units>",
             "[+1] Sight <for [Water] units>",
-            "[+50]% weight to this choice for AI decisions <when number of [[Coastal] Cities] is more than [6]>",
-            "[+100]% weight to this choice for AI decisions <when number of [[Coastal] Cities] is more than [9]>"
+            "[+50]% weight to this choice for AI decisions <when number of [[Coastal] Cities] is more than [5]>",
+            "[+100]% weight to this choice for AI decisions <when number of [[Coastal] Cities] is more than [8]>"
         ],
         "policies": [
             {
                 "name": "Maritime Infrastructure",
                 "uniques": [
-                    "[+3 Production] [in all coastal cities]",
-                    "[+100]% Production when constructing [Harbor] buildings [in all coastal cities]"
+                    "[+3 Production] [in all coastal cities]"
                 ],
                 "row": 1,
                 "column": 2
@@ -520,7 +521,7 @@
             {
                 "name": "Treasure Fleets",
                 "uniques": [
-                    "[+25]% [Gold] from Trade Routes"
+                    "[+25]% [Gold] from Trade Routes <in [Coastal] cities>"
                 ],
                 "requires": ["Merchant Navy"],
                 "row": 3,
@@ -530,7 +531,7 @@
                 "name": "Exploration Complete",
                 "uniques": [
                     "May buy [Great Admiral] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500]) <starting from the [Industrial era]>",
-                    "[+50]% XP gained from combat <for [{Military} {Water}] units>",
+                    "[+100]% Production when constructing [Harbor] buildings [in all coastal cities]",
                     "Get the leader title of [[leaderName] the Captain]"
                 ]
             }
@@ -553,7 +554,8 @@
             {
                 "name": "Mercenary Army",
                 "uniques": [
-                    "May buy [Landsknecht] units with [Gold] [in all cities]"
+                    "May buy [Landsknecht] units with [Gold] [in all cities]",
+                    "[-25]% maintenance costs <for [Mercenary Unit] units>",
                 ],
                 "row": 1,
                 "column": 2
