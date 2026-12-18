@@ -52,7 +52,7 @@
 		"unitType": "Scout",
 		"movement": 2,
 		"strength": 5,
-		"rangedStrength": 5,
+		"rangedStrength": 6,
 		"range": 1,
 		"cost": 25,
 		"requiredTech": "Agriculture",
@@ -608,7 +608,7 @@
 		"upgradesTo": "Longswordsman",
 		"obsoleteTech": "Gunpowder",
 		"hurryCostModifier": 20,
-		"uniques": ["[+100]% Strength <vs [Ranged] units> <when defending>","[-10]% Strength for enemy [Melee] units in adjacent [All] tiles"],
+		"uniques": ["[+100]% Strength <vs [Ranged] units> <when defending>", "Impossible to be flank"],
 		"promotions": ["Woodsman"],
 		"attackSound": "metalhit"
 	},
@@ -640,8 +640,7 @@
 		"obsoleteTech": "Steel",
 		"requiredResource": "Iron",
 		"hurryCostModifier": 20,
-		"uniques": ["Can be purchased with [Faith] [in all cities]",
-			"Can build [Pasture] improvements on tiles"],
+		"uniques": ["Can be purchased with [Faith] [in all cities]"],
 		"promotions": ["War Apostle I"],
 		"attackSound": "metalhit"
 	},
@@ -1382,8 +1381,8 @@
 		"obsoleteTech": "Combustion",
 		"requiredResource": "Horses",
 		"upgradesTo": "Landship",
-		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>", "[+100]% Strength <vs [Armored] units>"],
-		"promotions": ["[Rosiori] ability", "Shock I"],
+		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>", "[+50]% Strength <vs [Cavalry] units>","[+100]% Strength <vs [Armored] units>"],
+		"promotions": ["Shock I"],
 		"attackSound": "cavalry"
 	},
 	{
@@ -1564,7 +1563,7 @@
 		"strength": 70,
 		"cost": 375,
 		"requiredTech": "Plastics",
-		"promotions": ["Winter Infantry","Great Generals II"],
+		"promotions": ["Great Generals II"],
 		"upgradesTo": "Mechanized Infantry",
 		"obsoleteTech": "Mobile Tactics",
 		"attackSound": "shot"
