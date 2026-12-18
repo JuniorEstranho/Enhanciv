@@ -970,8 +970,8 @@
 
 		"tradeRequest": "The Kongo will cover all costs of this agreement.",
 
-		"outerColor": [68, 54, 49],
-		"innerColor": [109, 163, 35],
+		"outerColor": [23, 62, 30],
+		"innerColor": [159, 3, 0],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Foreign Missionaries",
 		"uniques": ["May buy [Missionary] units with [Gold] [in all cities in which the majority religion is a major religion]",
@@ -1003,8 +1003,8 @@
 
 		"tradeRequest": "We have many things to discuss and have much to benefit from each other.",
 
-		"outerColor": [27,33,96],
-		"innerColor": [255,0,0],
+		"outerColor": [27, 33, 96],
+		"innerColor": [255, 0, 0],
 		"favoredReligion": "Confucianism",
 		"uniqueName": "Scholars of the Jade Hall",
 		"uniques": ["[+2 Science] from every specialist [in all cities]",
@@ -1037,8 +1037,8 @@
 
 		"tradeRequest": "My friend, does this seem reasonable to you?",
 
-		"outerColor": [131, 98, 41],
-		"innerColor": [146, 146, 156],
+		"outerColor": [64, 57, 44],
+		"innerColor": [255, 255, 255],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Conqueror Storm",
 		"uniques": ["[+1] Range <for [Siege] units> <before discovering [Dynamite]>",
@@ -1172,7 +1172,7 @@
 		"innerColor": [255, 201, 200],
 		"favoredReligion": "Zoroastrianism",
 		"uniqueName": "Achaemened Might",
-		"uniques": ["Upon capturing a city, receive [5] times its [Culture] production as [Golden Age points] immediately <hidden from users>",
+		"uniques": ["Upon capturing a city, receive [5] times its [Culture] production as [Golden Age points] immediately",
 			"Comment [All military units gain +2 XP per turn during a Golden Age]"]
 		"cities": ["Persepolis","Parsagadae","Susa","Ecbatana","Tarsus","Gordium","Bactra","Sardis","Ergili","Dariushkabir",
 			"Ghulaman","Zohak","Istakhr","Jinjan","Borazjan","Herat","Dakyanus","Bampur","Turengtepe","Rey","Shiraz",
