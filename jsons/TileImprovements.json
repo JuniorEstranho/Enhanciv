@@ -264,7 +264,7 @@
 		"turnsToBuild": 7,
 		"techRequired": "Construction",
 		"happiness": 2,
-		"uniques": ["[+2 Culture] <after discovering [Civil Service]",
+		"uniques": ["[+2 Culture] <after discovering [Civil Service]>",
 			"Does not need removal of [Forest]",
 			"Does not need removal of [Jungle]",
 			"Unavailable <within [2] tiles of a [Batéy]> <hidden from users>",
