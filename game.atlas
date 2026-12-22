@@ -56,7 +56,7 @@ NationIcons/The Tupi
 NationIcons/Portugal
   rotate: false
   xy: 1200, 0
-  size: 157, 177
+  size: 200, 200
   orig: 100, 100
   offset: 0, 0
   index: -1
@@ -202,8 +202,8 @@ BuildingIcons/Ziggurat
   index: -1
 BuildingIcons/Longhouse
   rotate: false
-  xy: 200, 200
-  size: 200, 200
+  xy: 220, 220
+  size: 180, 180
   orig: 100, 100
   offset: 0, 0
   index: -1
@@ -232,13 +232,6 @@ BuildingIcons/Candi
   rotate: false
   xy: 1600, 600
   size: 200, 200
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Batéy
-  rotate: false
-  xy: 500, 200
-  size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
@@ -343,13 +336,6 @@ UnitIcons/Great Musician
 UnitIcons/Merchant of Venice
   rotate: false
   xy: 1700, 1500
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Great Navigator
-  rotate: false
-  xy: 1900, 1000
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -578,9 +564,9 @@ ImprovementIcons/Maloca
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Feitoria
+ImprovementIcons/Batéy
   rotate: false
-  xy: 1200, 400
+  xy: 500, 200
   size: 200, 200
   orig: 100, 100
   offset: 0, 0
@@ -589,13 +575,6 @@ ImprovementIcons/Kasbah
   rotate: false
   xy: 1000, 1400
   size: 200, 200
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-ImprovementIcons/Outback Station
-  rotate: false
-  xy: 1800, 1300
-  size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
@@ -623,20 +602,6 @@ UnitPromotionIcons/Buffalo Loins
 UnitPromotionIcons/Homeland Guardian
   rotate: false
   xy: 1200, 1200
-  size: 200, 200
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Police Guard
-  rotate: false
-  xy: 1400, 1400
-  size: 200, 200
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Highway Patrol
-  rotate: false
-  xy: 1400, 1400
   size: 200, 200
   orig: 100, 100
   offset: 0, 0
