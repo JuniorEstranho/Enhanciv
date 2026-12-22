@@ -937,8 +937,8 @@
 
 		"tradeRequest": "The Kongo will cover all costs of this agreement.",
 
-		"outerColor": [85, 223, 33],
-		"innerColor": [186, 139, 36],
+		"outerColor": [141, 154, 0],
+		"innerColor": [60, 45, 32],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Foreign Missionaries",
 		"uniques": ["May buy [Missionary] units with [Gold] [in all cities in which the majority religion is a major religion]",
