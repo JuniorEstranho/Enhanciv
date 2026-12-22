@@ -336,39 +336,6 @@
 		"spyNames": ["Basil", "Nikophoros", "Demetrios", "Philippos", "Theophylaktos", "Simonis", "Zoe", "Ioanno", "Xene", "Euphrosyne"]
 	},
 	{
-		"name": "Caribbean", // likes Polynesia, represents all Caribbean Sea
-		"leaderName": "Agüeybaná II",
-		"adjective": ["Caribbean"],
-		"startBias": ["Coast"],
-		"preferredVictoryType": "Cultural",
-		"personality": "Agüeybaná II",
-
-		"startIntroPart1": "Great Chieftain of Boriken! Before Columbus, the Caribbean islands are habitated by the Tainos people. When the Spanish Conquistador's arrives, you shelter them under our home but them with your ruthless greed - pillaged our home and enslaved our people, forcing us to fight against them. were defeated but the new mixed caribbean population increases and spelled the colonizers. Much nations births in this seas, likes: Cuba, Haiti, Dominicana, Bahamas, Jamaica and more.",
-		"startIntroPart2": "O Brave Agüeybaná II - the caribbean tropicals seas are waiting for you. Your people needs your presence to govern our new home - dont let foreigners take our lands from us.",
-
-		"declaringWar": "On front, mens - You will not lie to me anymore!",
-		"attacked": "On guard, mens - We need protect them from you!",
-		"denounced": "It's feel like a war declaration.",
-		"defeated": "You're just a children murderer - barbaric and ignorant.",
-		"introduction": "How you arrives here? Incredible! Everyone here wishes peace times.",
-
-		"neutralHello": "Good day.",
-		"hateHello": "It's you.",
-
-		"tradeRequest": "Maybe you be interested on it?",
-
-		"outerColor": [0, 210, 207],
-        "innerColor": [36, 87, 36],
-		"favoredReligion": "Catholicism",
-		"uniqueName": "Tropical Paradise",
-		"uniques": ["[+1 Food] [in all coastal cities] <when above [2] [Happiness]>",
-			"[+3 Food] [in all coastal cities] <when above [4] [Happiness]>",
-			"[+5 Food] [in all coastal cities] <when above [9] [Happiness]>"],
-		"cities": ["Boriken","Quisqueya","Xamayca","Cuba","Bahama","Guanasa","Cautio","Guanabo","Inagua","Trono de Enriquillo","Anigua","Adamaney",
-			"Amona","Ciquey","Siqueuo","Cairiani","Amonana","Bimini","Jumeto","Baaruco","Yucayoinequa","Caycos","Guaticabon"],
-		"spyNames": ["Anacaona", "Caonabo", "Hatuey", "Enriquillo", "Guacaraganíx", "Guarionex", "Abey", "Brizuela", "Doña Ines", "Hayuya", "Jumacao"]
-	},
-	{
 		"name": "Carthage",
 		"leaderName": "Dido",
 		"adjective": ["Carthaginian"],
@@ -970,8 +937,8 @@
 
 		"tradeRequest": "The Kongo will cover all costs of this agreement.",
 
-		"outerColor": [189, 145, 75],
-		"innerColor": [141, 18, 0],
+		"outerColor": [85, 223, 33],
+		"innerColor": [186, 139, 36],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Foreign Missionaries",
 		"uniques": ["May buy [Missionary] units with [Gold] [in all cities in which the majority religion is a major religion]",
@@ -1041,8 +1008,9 @@
 		"innerColor": [255, 255, 255],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Conqueror Storm",
-		"uniques": ["[+1] Range <for [Siege] units> <before discovering [Dynamite]>",
-			"[-33]% XP required for promotions <for [Mounted] units>"],
+		"uniques": ["[+25]% Strength <vs cities> <when attacking>",
+			"[-25]% Gold cost of upgrading <for [All] units>",
+			"[+1] Range <for [Siege] units> <before discovering [Dynamite]>"],
 		"cities": ["Pella","Alexandria","Halicarnassus","Parsetonium","Granicus","Carchemish","Marakanda","Gordium","Taxica","Arbela","Sardis","Cunaxa",
 			"Antioch","Ephesus","Ipsus","Side","Aneyra","Nisibis","Susia","Memphis","Bactra","Gaugamela","Pura","Gaza","Persepolis","Athens","Sparta"],
 		"spyNames": ["Hephaestion", "Parmenion", "Ptolemy", "Attalus", "Perdiccas", "Seleucus", "Balacrus" ,"Arybba" ,"Leonnatus" ,"Olympias", "Heraclides", "Philip", "Peithon"]
@@ -1173,6 +1141,7 @@
 		"favoredReligion": "Zoroastrianism",
 		"uniqueName": "Achaemened Might",
 		"uniques": ["Upon capturing a city, receive [5] times its [Culture] production as [Golden Age points] immediately",
+			"[+10]% Strength <for [All] units> <during a Golden Age>",
 			"Comment [All military units gain +2 XP per turn during a Golden Age]"]
 		"cities": ["Persepolis","Parsagadae","Susa","Ecbatana","Tarsus","Gordium","Bactra","Sardis","Ergili","Dariushkabir",
 			"Ghulaman","Zohak","Istakhr","Jinjan","Borazjan","Herat","Dakyanus","Bampur","Turengtepe","Rey","Shiraz",
@@ -1759,6 +1728,38 @@
 			"Gain [15] Influence per turn with City-States you could demand tribute from"],
 		"cities": ["Moscow","Leningrad","Stalingrad","Vladimir","Kiev","Kursk","Kaliningrad","Molotov","Ulyanosk","Leninsk","Kirovsk","Stalin",
 			"Marksshtadt","Sverdlovak","Marx","Stalinsk","Leninabad","Leninogorsk","Stalinabad","Voroshilov","Shalkhty","Staingrad","Kuybishev"]
+	},
+	{
+		"name": "The Taino",
+		"leaderName": "Agüeybaná II",
+		"adjective": ["Taino"],
+		"startBias": ["Coast"],
+		"preferredVictoryType": "Cultural",
+		"personality": "Agüeybaná II",
+
+		"startIntroPart1": "Great Chieftain of Boriken! Before Columbus, the Caribbean islands and antilles are habitated by the Tainos people, from the Arawak family, the best native sailors of American continent sail beyond South America to the Caribbean sea, bringing culture and diplomacy in theses antilles. When the Spanish Conquistador's arrives, you shelter them under our home but them with hes ruthless greed - pillaged our home and enslaved our people, forcing us to fight against them. defeated but not forgotten, the new caribbean population increases and spelled the colonizers.",
+		"startIntroPart2": "O Brave Agüeybaná II - the caribbean tropicals seas are waiting for you. Your people needs your presence to govern our new home - dont let foreigners take our lands from us.",
+
+		"declaringWar": "On front, mens - You will not lie to us anymore!",
+		"attacked": "On guard, mens - We need protect them from you!",
+		"denounced": "It's feel like a war declaration.",
+		"defeated": "You are just a children murderer - barbaric and ignorant.",
+		"introduction": "How you arrives here? Incredible! I am Agüeybaná II and there's my people, the Tainos.",
+
+		"neutralHello": "Good day.",
+		"hateHello": "It's you.",
+
+		"tradeRequest": "Maybe you be interested on it?",
+
+		"outerColor": [0, 210, 207],
+        "innerColor": [36, 87, 36],
+		"favoredReligion": "Catholicism",
+		"uniqueName": "Canoe Sailors",
+		"uniques": ["[+2] Movement <for [Embarked] units>",
+			"[30]% Food is carried over after population increases [in all coastal cities]"],
+		"cities": ["Boriken","Quisqueya","Xamayca","Cuba","Bahama","Guanasa","Cautio","Guanabo","Inagua","Trono de Enriquillo","Anigua","Adamaney",
+			"Amona","Ciquey","Siqueuo","Cairiani","Amonana","Bimini","Jumeto","Baaruco","Yucayoinequa","Caycos","Guaticabon"],
+		"spyNames": ["Anacaona", "Caonabo", "Hatuey", "Enriquillo", "Guacaraganíx", "Guarionex", "Abey", "Brizuela", "Hayuya", "Jumacao"]
 	},
 	{
 		"name": "The Tupi",
