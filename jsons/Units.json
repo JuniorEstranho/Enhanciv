@@ -105,6 +105,21 @@
 		"attackSound": "nonmetalhit",
 	},
 	{
+		"name": "Guazábara",
+		"uniqueTo": "The Taino",
+		"replaces": "Warrior",
+		"unitType": "Sword",
+		"movement": 2,
+		"strength": 9,
+		"cost": 40,
+		"requiredTech": "Agriculture",
+		"obsoleteTech": "Metal Casting",
+		"upgradesTo": "Swordsman",
+		"uniques": ["May upgrade to [Spearman] through ruins-like effects"],
+		"promotions": ["Amphibious"],
+		"attackSound": "nonmetalhit",
+	},
+	{
 		"name": "Brute",
 		"unitType": "Sword",
 		"uniqueTo": "Barbarians",
@@ -298,8 +313,8 @@
 		"uniqueTo": "Sumer",
 		"replaces": "Chariot Archer",
 		"unitType": "Archery",
-		"movement": 5,
-		"strength": 6,
+		"movement": 4,
+		"strength": 5,
 		"rangedStrength": 10,
 		"range": 1,
 		"cost": 56,
@@ -307,7 +322,7 @@
 		"requiredResource": "Horses",
 		"upgradesTo": "Knight",
 		"obsoleteTech": "Chivalry",
-		"uniques": ["No defensive terrain bonus", "Can move after attacking"],
+		"uniques": ["No defensive terrain bonus", "Can move after attacking", "Withdraws before melee combat <with [80]% chance>"],
 		"promotions": ["Cover I"],
 		"attackSound": "arrow"
 	},
@@ -608,8 +623,8 @@
 		"upgradesTo": "Longswordsman",
 		"obsoleteTech": "Gunpowder",
 		"hurryCostModifier": 20,
-		"uniques": ["[+100]% Strength <vs [Ranged] units> <when defending>", "Impossible to be flank"],
-		"promotions": ["Woodsman"],
+		"uniques": ["Double movement in [Forest]", "Impossible to be flank"],
+		"promotions": ["Cover I", "Cover II"],
 		"attackSound": "metalhit"
 	},
 	{
@@ -680,7 +695,7 @@
 		"replaces": "Pikeman",
 		"unitType": "Sword",
 		"movement": 2,
-		"strength": 18,
+		"strength": 19,
 		"cost": 90,
 		"requiredTech": "Civil Service",
 		"promotions": ["[Jagas Warrior] ability", "City Plunder II"],
@@ -1076,20 +1091,6 @@
 		"attackSound": "cannon"
 	},
 	{
-		"name": "Buccaneer",
-		"uniqueTo": "Caribbean",
-		"replaces": "Privateer",
-		"unitType": "Melee Water",
-		"movement": 5,
-		"strength": 25,
-		"cost": 150,
-		"requiredTech": "Navigation",
-		"upgradesTo": "Destroyer",
-		"uniques": ["May enter foreign tiles without open borders"],
-		"promotions": ["Coastal Raider I","Landing Party", "[Buccaneer] ability","[Privateer] ability"],
-		"attackSound": "cannon"
-	},
-	{
 		"name": "Sea Beggar",
 		"uniqueTo": "The Netherlands",
 		"replaces": "Privateer",
@@ -1381,7 +1382,7 @@
 		"obsoleteTech": "Combustion",
 		"requiredResource": "Horses",
 		"upgradesTo": "Landship",
-		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>", "[+50]% Strength <vs [Cavalry] units>","[+100]% Strength <vs [Armored] units>"],
+		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>", "[+50]% Strength <vs [Siege] units>","[+100]% Strength <vs [Armored] units>"],
 		"promotions": ["Shock I"],
 		"attackSound": "cavalry"
 	},
@@ -1482,8 +1483,8 @@
 		"requiredTech": "Replaceable Parts",
 		"upgradesTo": "Infantry",
 		"obsoleteTech": "Plastics",
-		"uniques": ["[+100]% Strength <when [Embarked]>"],
-		"promotions": ["[Digger] ability", "Sentry"],
+		"uniques": ["[+100]% Strength <when [Embarked]>", "[+1] Sight"],
+		"promotions": ["[Digger] ability"],
 		"attackSound": "shot"
 	},
 	{
@@ -1563,7 +1564,7 @@
 		"strength": 70,
 		"cost": 375,
 		"requiredTech": "Plastics",
-		"promotions": ["Great Generals II"],
+		"promotions": ["Snowstorm", "Ambush I"],
 		"upgradesTo": "Mechanized Infantry",
 		"obsoleteTech": "Mobile Tactics",
 		"attackSound": "shot"
