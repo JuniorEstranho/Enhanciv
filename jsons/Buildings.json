@@ -318,17 +318,6 @@
 			"Can only be built <in [Annexed] cities>"],
 		"requiredTech": "Mathematics"
 	},
-    {
-		"name": "Satrap's Court",
-		"uniqueTo": "Persia",
-		"replaces": "Courthouse",
-		"happiness": 5,
-		"percentStatBonus": {"gold": 10},
-		"hurryCostModifier": 50,
-		"uniques": ["Removes extra unhappiness from annexed cities",
-			"Can only be built <in [Annexed] cities>"],
-		"requiredTech": "Mathematics"
-	},
 	{
 		"name": "Hanging Gardens",
 		"greatPersonPoints": {"Great Artist": 1},
@@ -563,11 +552,10 @@
 		"name": "Ziggurat",
 		"uniqueTo": "Sumer",
 		"replaces": "Garden",
-		"faith": 1,
 		"percentStatBonus": {"science": 25},
 		"uniques": ["[+25]% Great Person generation [in this city]",
 			"[+1 Science] from [River] tiles [in this city]",
-			"Must have an owned [River] within [3] tiles"],
+			"Must be on [River]"],
 		"hurryCostModifier": 25,
 		"maintenance": 1,
 		"requiredTech": "Philosophy"
@@ -884,6 +872,18 @@
 	{
 		"name": "Bank",
 		"gold": 2,
+		"specialistSlots": {"Merchant": 1},
+		"hurryCostModifier": 15,
+		"percentStatBonus": {"gold": 25},
+		"requiredBuilding": "Market",
+		"requiredTech": "Banking"
+	},
+    {
+		"name": "Satrap's Court",
+		"uniqueTo": "Persia",
+		"replaces": "Bank",
+		"gold": 2,
+		"happiness": 2,
 		"specialistSlots": {"Merchant": 1},
 		"hurryCostModifier": 15,
 		"percentStatBonus": {"gold": 25},
