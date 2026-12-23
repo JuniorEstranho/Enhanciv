@@ -30,7 +30,9 @@
         "No defensive terrain bonus <in [Romania] tiles> <for [non-[Romania]] Civilizations> <when number of [Remaining [{Romania} {Hostile}] Civilizations] is equal to [1]> <hidden from users>",
         "[-1] Sight <in [Romania] tiles> <for [non-[Romania]] Civilizations> <when number of [Remaining [{Romania} {Hostile}] Civilizations] is equal to [1]> <hidden from users>",
         // Persia
-        "[This Unit] gains [2] XP <upon turn start> <during a Golden Age> <for [Persia] Civilizations> <hidden from users>"], 
+        "[This Unit] gains [2] XP <upon turn start> <during a Golden Age> <for [Persia] Civilizations> <hidden from users>",
+        // The Taino
+        "Withdraws before melee combat <when [Embarked]> <for [The Taino] Civilizations> <hidden from users>"], 
     "civilopediaText": [
         {"text": "Global uniques are ruleset-wide modifiers that apply to all civilizations."}
     ]
