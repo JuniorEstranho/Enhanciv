@@ -159,6 +159,7 @@
 		"favoredReligion": "Protestantism",
 		"uniqueName": "Dreamtime",
 		"uniques": ["[Settler] units gain the [Ignore terrain cost] promotion",
+			"[Great Engineer] is earned [50]% faster",
 			"[+2 Faith] for every known Natural Wonder"],
 		"cities": ["Canberra","Sydney","Melbourne","Brinsbane","Adelaide","Perth","Darwin","Hobart","Newcastle","Laucnceston",
 			"Balladonia","Kalgoorlie","Minilya","Carnarvon","Cooktown","Georgetown","Townsville","Gladstone","Bundaberg","Rockhampton",
@@ -1173,12 +1174,11 @@
 		"tradeRequest": "How do you like my offer?",
 
 		"outerColor": [245, 0, 0],
-		"innerColor": [255, 200, 200],
+		"innerColor": [32, 0, 0],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Solidarity",
 		"uniques": ["[+1 Culture] per [1] social policies adopted",
-			"[+2 Culture] per [3] social policies adopted",
-			"[+3 Culture] per [5] social policies adopted"],
+			"[+2 Culture] per [3] social policies adopted"],
 		"cities": ["Warsaw","Cracow","Lodz","Wroclaw","Poznan„","Gdansk","Szczecin","Bydgoszcz","Lublin","Sopot",
 			"Katowice","Bialystok","Gdynia","Swidnica","Czestochowa","Radom","Torun„","Kielce","Gliwice","Lowicz",
 			"Bytom","Olsztyn","Rzeszow","Ruda Slaska","Bielsko-Biala","Rybnik","Plock","Elblag","Gorzow Wielkopolski","Opole",
@@ -1247,11 +1247,12 @@
 		"innerColor": [0, 45, 114],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Mare Clausum",
-		"uniques": ["[+1 Gold] from every [Merchant]",
-			"[+50]% [Gold] from Trade Routes <in [Coastal] cities>"],
+		"uniques": ["[+100]% [Gold] from Trade Routes <in [Coastal] cities>",
+			"[+50]% maintenance on road & railroads"],
 		"cities": ["Lisbon","Porto","Braga","Coimbra","Funchal","Leiria","Goa","Vila Nova de Gaia","Aveiro","Evora",
 			"Faro","Castelo Branco","Bissau","Guarda","Praia","Braganza","Beja","Tomar",
-			"Maputo","Tavira","Figueira da Foz","Viana do Castelo","São Tomé and Príncipe","Silves","Sintra","Dili","Lamego"]
+			"Maputo","Tavira","Figueira da Foz","Viana do Castelo","São Tomé and Príncipe","Silves","Sintra","Dili","Lamego"],
+		"spyNames": ["Francisco", "Gaspar", "Alvaro", "Bento", "Roberto", "Afonso", "Galeote", "Diogo", "Eliana", "Oriana"],
 	},
 	{
 		"name": "Russia",
@@ -1315,8 +1316,7 @@
 		"innerColor": [205, 85, 0],
 		"favoredReligion": "Orthodoxy",
 		"uniqueName": "Dragon of Wallachia",
-		"uniques": ["[-50]% Gold given to enemy if city is captured",
-			"Comment [Enemy units dont have defensive terrain bonus and -1 Sight in your territory]",
+		"uniques": ["Comment [Enemy units dont have defensive terrain bonus and -1 Sight in your territory]",
 			"Comment [Foreign cities near to your cities has penalty cost to acquiring tiles and more culture cost to natural border growth based on how much near they are]"],
 		"cities": ["Tirgoviste","Bucharest","Cluj-Napoca","Iasi","Constanta","Timisoara","Caralasi","Slobozia",
 			"Giurgiu","Pitesti","Slatina","Braila","Tulcea","Galati","Focsani","Sfontu","Gheorgha","Brasov","Romnicu Volcea",
@@ -1692,42 +1692,12 @@
 		"uniqueName": "Barbary Corsairs",
 		"uniques": ["[{Water} {Melee}] units gain the [Landing Party] promotion",
 			"When defeating a [Water] unit, earn [25] Gold and recruit it <with [50]% chance>",
+			"No movement cost to pillage <for [Water] units>",
 			"[-66]% maintenance costs <for [Water] units>"],
 		"cities": ["Istanbul","Edirne","Ankara","Bursa","Konya","Samsun","Gaziantep","Diyarbakır","Izmir","Kayseri","Malatya",
 			"Mersin","Antalya","Zonguldak","Denizli","Ordu","Muğla","Eskişehir","Inebolu","Sinop","Adana","Artvin",
 			"Bodrum","Eregli","Silifke","Sivas","Amasya","Marmaris","Trabzon","Erzurum","Urfa","Izmit","Afyonkarahisar"],
 		"spyNames": ["Ibrahim", "Bayezid", "Sokollu", "Mahmut", "Uveys", "Roxelana", "Safiye", "Hafsa", "Kosem", "Nurbanu"]
-	},
-	{
-		"name": "The Soviets",
-		"leaderName": "Joseph Stalin",
-		"adjective": ["Soviet"],
-		"startBias": ["Tundra"],
-		"preferredVictoryType": "Scientific",
-		"personality": "Joseph Stalin",
-
-		"startIntroPart1": "",
-		"startIntroPart2": "",
-
-		"declaringWar": "It's too late for peace treaties. Our comrades will reduces you nation to misery!",
-		"attacked": "Our comrades will not surrender. Let's show the world our power!",
-		"denounced": "You are not our comrade, you are just a traitor trotskyist!",
-		"defeated": "Even after all, I not recognize you as a legitimate leader. My comrades never will accept you!",
-		"introduction": "Greetings. I am your comrade Joseph Stalin. Come here let's drink something and talk more about you.",
-
-		"neutralHello": "Hello, again.",
-		"hateHello": "Ahh... you...",
-
-		"tradeRequest": "Hey comrade, let's do this pact?",
-
-		"outerColor": [203, 11, 5],
-		"innerColor": [63, 11, 5],
-		"favoredReligion": "Orthodoxy",
-		"uniqueName": "Iron Curtain",
-		"uniques": ["Comment [Enemy land units must spend 1 extra movement point when inside in a allied City-State territory]",
-			"Gain [15] Influence per turn with City-States you could demand tribute from"],
-		"cities": ["Moscow","Leningrad","Stalingrad","Vladimir","Kiev","Kursk","Kaliningrad","Molotov","Ulyanosk","Leninsk","Kirovsk","Stalin",
-			"Marksshtadt","Sverdlovak","Marx","Stalinsk","Leninabad","Leninogorsk","Stalinabad","Voroshilov","Shalkhty","Staingrad","Kuybishev"]
 	},
 	{
 		"name": "The Taino",
@@ -1756,6 +1726,7 @@
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Canoe Sailors",
 		"uniques": ["Comment [Embarked units withdraws before melee combat]",
+			"[+2] Movement <for [Embarked] units>",
 			"[+2 Food, +1 Faith] from every [Atoll]"],
 		"cities": ["Boriken","Quisqueya","Xamayca","Cuba","Bahama","Guanasa","Cautio","Guanabo","Inagua","Trono de Enriquillo","Anigua","Adamaney",
 			"Amona","Ciquey","Siqueuo","Cairiani","Amonana","Bimini","Jumeto","Baaruco","Yucayoinequa","Caycos","Guaticabon"],
@@ -1983,18 +1954,6 @@
 	},
 
 	{
-		"name": "Cairo",
-		"adjective": ["Cairene"],
-		"cityStateType": "Maritime",
-
-		"declaringWar": "You leave us no choice. War it must be.",
-		"attacked": "Very well, this shall not be forgotten.",
-		"defeated": "We were too weak to protect ourselves...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [246, 253, 160],
-		"cities": ["Cairo"]
-	},
-	{
 		"name": "Cape Town",
 		"adjective": ["Capetonian"],
 		"cityStateType": "Maritime",
@@ -2105,6 +2064,7 @@
 		"innerColor": [193, 84, 255],
 		"cities": ["Vancouver"],
 	},
+	
 	{
 		"name": "Antwerp",
 		"adjective": ["Antwerpenaar"]
@@ -2292,6 +2252,18 @@
 		"cities": ["Budapest"]
 	},
 	{
+		"name": "Cairo",
+		"adjective": ["Cairene"],
+		"cityStateType": "Militaristic",
+
+		"declaringWar": "We will repel your forces, mine mamelukes will do a lesson on you!",
+		"attacked": "The great Saladin will never kneel to tyrants like you. May God forgive you for it, but me not!",
+		"defeated": "Even with all my wisdom, I was still defeated. Well, it's to your credit that you beat me.",
+		"outerColor": [0, 0, 0],
+		"innerColor": [246, 253, 160],
+		"cities": ["Cairo"]
+	},
+	{
 		"name": "Hanoi",
 		"adjective": ["Hanoian"],
 		"cityStateType": "Militaristic",
@@ -2314,7 +2286,7 @@
 		"defeated": "Why have you forsaken us my lord?",
 		"outerColor": [0, 0, 0],
 		"innerColor": [246, 253, 160],
-		"cities": ["Kumasi"],
+		"cities": ["Kumasi"]
 	},
 	{
 		"name": "Sidon",
