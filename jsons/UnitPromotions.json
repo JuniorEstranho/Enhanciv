@@ -780,12 +780,6 @@
 		"uniques": ["No movement cost to pillage","[+20]% Strength <when fighting in [Foreign Land] tiles>"]
 	},
 	{
-		"name": "Snowstorm", //Only for Red Army and subsequent upgrades
-		"uniques": ["Comment [Attacked units will suffer damage per turn if continue in your territory for 3 turns]",
-			"[+25]% Strength <when fighting in [Tundra] tiles>","[+25]% Strength <when fighting in [Snow] tiles>",
-			"[Target Unit] gains the [Russian Winter] status for [3] turn(s) <upon damaging a [Land] unit> <when attacking> <hidden from users>"]
-	},
-	{
 		"name": "Slinger Withdraw", //Only for Slinger units and subsequent upgrades
 		"uniques": ["Withdraws before melee combat <with [80]% chance>"]
 	},
@@ -815,6 +809,10 @@
 		"uniques": ["May attack when embarked", "[+100]% Strength <when [Embarked]> <when defending>"]
 	},
 	{
+		"name": "[Chu-Ko-Nu] ability",
+		"uniques": ["[1] Additional attacks per turn", "Can move after attacking"]
+	},
+	{
 		"name": "[Janissary] ability",
 		"uniques": ["Heals [50] damage if it kills a unit", "[This Unit] heals [100] HP <upon conquering a city>"]
 	},
@@ -841,7 +839,7 @@
 	},
 	{
 		"name": "[Pracinha] ability",
-		"uniques": ["[+25]% Strength <during a Golden Age>"]
+		"uniques": ["[+33]% Strength <during a Golden Age>"]
 	},
 	{
 		"name": "[Digger] ability",
@@ -929,12 +927,6 @@
 	{   // Negative status
 		"name": "Stunned", //Heavy Charge
 		"uniques": ["[-10]% Strength <when defending>","[-1] Movement","[-1] Sight","Rough terrain penalty", "Will not be displayed in Civilopedia"],
-		// "outerColor": [0, 0, 0]
-		"innerColor": [0, 0, 200]
-	},
-	{
-		"name": "Russian Winter", //Snowstorm
-		"uniques": ["[-10]% Strength","[This Unit] takes [6] damage <upon ending a turn in a [The Soviets] tile>","Unable to pillage tiles","Can only heal by pillaging", "Will not be displayed in Civilopedia"],
 		// "outerColor": [0, 0, 0]
 		"innerColor": [0, 0, 200]
 	}
