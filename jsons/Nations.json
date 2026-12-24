@@ -923,7 +923,7 @@
 		"preferredVictoryType": "Religious",
 		"personality": "Mvemba a Nzinga",
 
-		"startIntroPart1": "O Mvemba a Nzinga or however you like be called Alfonso I, The Apostle of Kongo. The Kongo Kingdom he was the greatest power in West Africa and became more stronger by the power of arquebus given by Portugueses. You're more known by your reforces to convert the Kongo to Catholicism and demand sum of Missionaries from Portugal. The Kongo faced unimaginable challenges to survive and was dismantled and annexed by those who called us a allies.",
+		"startIntroPart1": "O Mvemba a Nzinga or however you like be called Alfonso I. The Kongo Kingdom he was the greatest power in West Africa raised by the gracious King Lukeni and became more stronger with you from the power of arquebus given by Portugueses. You're more known by your reforces to convert the Kongo to Catholicism constructing schools and cathedrals, including the Kulumbimbi, the first cathedral in West Africa. You demanded sum of christian missionaries from Portugal giving to you the honorable title, Apostle of Kongo. The Kongo faced unimaginable challenges to survive and was dismantled and annexed by those who called us a allies.",
 		"startIntroPart2": "Mvemba a Nzinga, Our incredible apostle. We needs your knowledge to govern the gracious and powered Kongo Kingdom! We can conquist everything like the old days? including the test of time?",
 
 		"declaringWar": "I decided - your reign is devilish, We don't need your profanity soul in this world.",
@@ -1008,7 +1008,7 @@
 		"innerColor": [255, 255, 255],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Conqueror Storm",
-		"uniques": ["[Gold] cost of purchasing [Courthouse] buildings [-33]%",
+		"uniques": ["[Gold] cost of purchasing [Courthouse] buildings [-50]%",
 			"[+1] Range <for [Siege] units> <before discovering [Dynamite]>"],
 		"cities": ["Pella","Alexandria","Halicarnassus","Parsetonium","Granicus","Carchemish","Marakanda","Gordium","Taxica","Arbela","Sardis","Cunaxa",
 			"Antioch","Ephesus","Ipsus","Side","Aneyra","Nisibis","Susia","Memphis","Bactra","Gaugamela","Pura","Gaza","Persepolis","Athens","Sparta"],
@@ -1315,7 +1315,7 @@
 		"innerColor": [205, 85, 0],
 		"favoredReligion": "Orthodoxy",
 		"uniqueName": "Dragon of Wallachia",
-		"uniques": ["[-50]% Gold given to enemy if city is captured <in [All] cities>",
+		"uniques": ["[-50]% Gold given to enemy if city is captured",
 			"Comment [Enemy units dont have defensive terrain bonus and -1 Sight in your territory]",
 			"Comment [Foreign cities near to your cities has penalty cost to acquiring tiles and more culture cost to natural border growth based on how much near they are]"],
 		"cities": ["Tirgoviste","Bucharest","Cluj-Napoca","Iasi","Constanta","Timisoara","Caralasi","Slobozia",
