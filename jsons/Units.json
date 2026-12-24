@@ -111,7 +111,7 @@
 		"unitType": "Sword",
 		"movement": 2,
 		"strength": 9,
-		"cost": 40,
+		"cost": 36,
 		"requiredTech": "Agriculture",
 		"obsoleteTech": "Metal Casting",
 		"upgradesTo": "Swordsman",
@@ -620,11 +620,11 @@
 		"strength": 14,
 		"cost": 75,
 		"requiredTech": "Iron Working",
-		"upgradesTo": "Longswordsman",
+		"upgradesTo": "Musketman",
 		"obsoleteTech": "Gunpowder",
 		"hurryCostModifier": 20,
-		"uniques": ["Double movement in [Forest]", "Impossible to be flank"],
-		"promotions": ["Cover I", "Cover II"],
+		"uniques": ["[+100]% Strength <vs [Ranged] units> <when defending>", "[+25]% Strength <vs [Melee] units>", "Impossible to be flank"],
+		"promotions": ["Woodsman"],
 		"attackSound": "metalhit"
 	},
 	{
@@ -695,7 +695,7 @@
 		"replaces": "Pikeman",
 		"unitType": "Sword",
 		"movement": 2,
-		"strength": 19,
+		"strength": 18,
 		"cost": 90,
 		"requiredTech": "Civil Service",
 		"promotions": ["[Jagas Warrior] ability", "City Plunder II"],
@@ -787,23 +787,6 @@
 		"attackSound": "arrow"
 	},
 	{
-		"name": "Manchu Cavalry",
-		"uniqueTo": "China",
-		"replaces": "Knight",
-		"unitType": "Archery",
-		"movement": 4,
-		"strength": 17,
-		"rangedStrength": 14,
-		"cost": 120,
-		"requiredTech": "Chivalry",
-		"obsoleteTech": "Military Science",
-		"upgradesTo": "Cavalry",
-		"requiredResource": "Horses",
-		"uniques": ["Can move after attacking","No defensive terrain bonus","[+25]% Strength <vs [Gunpowder] units>"],
-		"promotions": ["Blitz"],
-		"attackSound": "arrow"
-	},
-	{
 		"name": "Naresuan's Elephant",
 		"uniqueTo": "Siam",
 		"replaces": "Knight",
@@ -876,6 +859,21 @@
 		"cost": 120,
 		"requiredTech": "Machinery",
 		"upgradesTo": "Gatling Gun",
+		"obsoleteTech": "Industrialization",
+		"attackSound": "crossbow"
+	},
+	{
+		"name": "Chu-Ko-Nu",
+		"uniqueTo": "China",
+		"replaces": "Crossbowman",
+		"unitType": "Archery",
+		"movement": 2,
+		"strength": 13,
+		"rangedStrength": 14,
+		"cost": 120,
+		"requiredTech": "Machinery",
+		"upgradesTo": "Gatling Gun",
+		"promotions": ["[Chu-Ko-Nu] ability"],
 		"obsoleteTech": "Industrialization",
 		"attackSound": "crossbow"
 	},
@@ -1220,7 +1218,7 @@
 		"cost": 185,
 		"requiredTech": "Metallurgy",
 		"requiredResource": "Horses",
-		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>","[+1] Sight","Can move immediately once bought", "Mercenary Unit","Only available <after adopting [Military Caste]>"],
+		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>","[+1] Sight", "Mercenary Unit","Only available <after adopting [Military Caste]>"],
 		"promotions": ["Formation I", "[Sipahi] ability"],
 		"upgradesTo": "Anti-Tank Gun",
 		"obsoleteTech": "Combined Arms",
@@ -1556,20 +1554,6 @@
 		"attackSound": "shot"
 	},
 	{
-		"name": "Red Army",
-		"uniqueTo": "The Soviets",
-		"replaces": "Infantry",
-		"unitType": "Gunpowder",
-		"movement": 2,
-		"strength": 70,
-		"cost": 375,
-		"requiredTech": "Plastics",
-		"promotions": ["Snowstorm", "Ambush I"],
-		"upgradesTo": "Mechanized Infantry",
-		"obsoleteTech": "Mobile Tactics",
-		"attackSound": "shot"
-	},
-	{
 		"name": "Carrier",
 		"unitType": "Aircraft Carrier",
 		"movement": 5,
@@ -1755,7 +1739,7 @@
 	{
 		"name": "Anti-Tank Gun",
 		"unitType": "Gunpowder",
-		"movement": 2,
+		"movement": 3, // one additional movement
 		"strength": 50,
 		"cost": 300,
 		"requiredTech": "Combined Arms",
