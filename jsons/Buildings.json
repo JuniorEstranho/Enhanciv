@@ -498,6 +498,17 @@
 		"requiredTech": "Engineering"
 	},
 	{
+		"name": "Hammam",
+		"uniqueTo": "The Ottomans",
+		"replaces": "Aqueduct",
+		"happiness": 2,
+		"faith": 1,
+		"maintenance": 1,
+		"hurryCostModifier": 0,
+		"uniques": ["[50]% Food is carried over after population increases [in this city]"],
+		"requiredTech": "Engineering"
+	},
+	{
 		"name": "Great Wall",
 		"culture": 3,
 		"greatPersonPoints": {"Great Engineer": 1},
@@ -570,17 +581,6 @@
 		"percentStatBonus": {"production": 10},
 		"hurryCostModifier": 25,
 		"maintenance": 1,
-		"requiredTech": "Theology"
-	},
-    {
-		"name": "Hammam",
-		"uniqueTo": "The Ottomans",
-		"replaces": "Garden",
-		"faith": 2,
-		"happiness": 2,
-		"uniques": ["[+25]% Great Person generation [in this city]", "[30]% Food is carried over after population increases [in this city]"],
-		"hurryCostModifier": 25,
-		"maintenance": 2,
 		"requiredTech": "Theology"
 	},
 	{
