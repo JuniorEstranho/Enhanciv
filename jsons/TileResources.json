@@ -543,5 +543,19 @@
 				"link": "Nations/Indonesia"
 			},
 		],
+	},
+		// others
+	{
+		"name": "Artifact",
+		"resourceType": "Bonus",
+		"uniques": ["Doesn't generate naturally", "Excluded from map editor"],
+		"civilopediaText": [
+			{
+				"text": "[+2 Culture] per each",
+				"link": "Nations/Australia",
+				"link": "Nations/Kongo",
+				"link": "Nations/The Taino"
+			}
+		]
 	}
 ]
