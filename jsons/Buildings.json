@@ -420,7 +420,7 @@
 		"cost": 125,
 		"culture": 1,
 		"isNationalWonder": true,
-		"uniques": ["Only available <if [Monument] is constructed in all [non-[Puppeted]] cities>", "[+25]% Great Person generation [in this city]", "Cost increases by [30] per owned city"],
+		"uniques": ["Only available <if [Monument] is constructed in all [non-[Puppeted]] cities>", "[+25]% Great Person generation [in this city]", "Provides [1] [Artifact]", "Cost increases by [30] per owned city"],
 		"requiredTech": "Drama and Poetry"
 	},
 	{
@@ -482,11 +482,11 @@
 	},
 	{
 		"name": "Great Zimbabwe", // OG wonder (idea and quote from Civ6)
-		"culture": 2,
-		"gold": 2,
+		"culture": 1,
+		"gold": 1,
 		"isWonder": true,
 		"greatPersonPoints": {"Great Merchant": 1},
-		"uniques": ["[+1 Gold] from [Quarry] tiles [in this city]"],
+		"uniques": ["Free [Great Merchant] appears", "[+25]% Gold from Great Merchant trade missions"],
 		"requiredTech": "Currency",
 		"quote": "'King Solomon gave the Queen of Sheba all she desired and asked for; besides what he had given her out of his royal bounty. So she turned and went to her own country, she and her servants.' - 1 Kings, 10:13"
 	},
@@ -1116,20 +1116,6 @@
 		"requiredResource": "Coal",
 		"requiredTech": "Industrialization"
 	},
-    {
-		"name": "Statal Factory",
-		"uniqueTo": "The Soviets",
-		"replaces": "Factory",
-		"cost": 360,
-		"production": 4,
-		"percentStatBonus": {"production": 10, "science": 8},
-		"specialistSlots": {"Engineer": 2},
-		"requiredBuilding": "Workshop",
-		"maintenance": 1,
-		"hurryCostModifier": 0,
-		"requiredResource": "Coal",
-		"requiredTech": "Industrialization"
-	},
 	{
 		"name": "Big Ben",
 		"culture": 1,
@@ -1207,7 +1193,7 @@
 		"name": "Hotel", // BNW building (adapted)
 		"cost": 300,
 		"maintenance": 1,
-		"requiredBuilding": "Museum",
+		"requiredResource": "Artifact",
 		"requiredTech": "Refrigeration",
 		"uniques": ["[+2 Culture] from [Landmark] tiles [in this city]"]
 	},
