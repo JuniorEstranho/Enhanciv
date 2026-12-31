@@ -549,7 +549,7 @@
 		"name": "Ethiopia",
 		"leaderName": "Haile Selassie",
 		"adjective": ["Ethiopian"],
-		"startBias": ["Hill"],
+		"startBias": ["Jungle"],
 		"preferredVictoryType": "Cultural",
 		"personality": "Haile Selassie",
 
@@ -606,7 +606,7 @@
 		"uniqueName": "City of Light",
 		"uniques": ["[+2 Culture] from every specialist [in capital]",
 			"Comment [Gain a [Culture] boost in capital upon constructing a [World Wonder] in capital]",
-			"[+66]% [Culture] [in capital] <for [10] turns> <upon constructing [World Wonder] [in capital]> <hidden from users>"],
+			"[+67]% [Culture] [in capital] <for [10] turns> <upon constructing [World Wonder] [in capital]> <hidden from users>"],
 		"cities": ["Paris","Orleans","Lyon","Troyes","Tours","Marseille","Chartres","Avignon","Rouen","Grenoble",
 			"Dijon","Amiens","Cherbourg","Poitiers","Toulouse","Bayonne","Strasbourg","Brest","Bordeaux","Rennes",
 			"Nice","Saint Etienne","Nantes","Reims","Le Mans","Montpellier","Limoges","Nancy","Lille","Caen","Toulon",
@@ -674,8 +674,7 @@
 		"innerColor": [31, 15, 108],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Patriotic Army",
-		"uniques": ["[+50]% Golden Age length",
-			"[+10]% Production when constructing [All] buildings [in all cities] <during a Golden Age>",
+		"uniques": ["[+10]% [Production] [in all cities] <during a Golden Age>",
 			"[+1] Movement <for [All] units> <during a Golden Age>"],
 		"cities": ["Bogotá","Cartagena","Medellín","Cúcuta","Popaya","Caracas","Maracaibo","Valencia","Cumana","Quito","Guayaquil","Cuencia","Panama City", 
 			"Neiva","Leticía","Mérida","Barinas","Iquitos","Moyobamba","Zarumilla","Tumbes","Jaén","Angostura","Cali"],
@@ -942,12 +941,12 @@
 		"innerColor": [60, 45, 32],
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Foreign Missionaries",
-		"uniques": ["[Faith] cost of purchasing [Missionary] units [-67]%",
+		"uniques": ["[Faith] cost of purchasing [Missionary] units [-70]%",
 			"[+2] Movement <for [Religious Unit] units>",
 			"[+1 Faith] <for every [Artifact]>"],
 		"cities": ["M'Banza Kongo","Soyo","Lovota","Mbula","N'Kondo","Wandu","Wembo","Kiova","Pinda","Nsoyo","Mbamba","Mpemba","Mukatu","Ndembu","Nkuso",
 			"Mbata","Mpangu","Kundi","Songo","Okango","Kongo a Niaza","Nsonso"],
-		"spyNames": ["Lukeni","Nkuwu","Nkanga","Npanzu","Nkumbi","Mpemba","Nerika","Nzenze","Ntumba","Mvita"]
+		"spyNames": ["Nkuwu","Nkanga","Npanzu","Nkumbi","Mpemba","Nerika","Nzenze","Ntumba","Mvita"]
 	},
 	{
 		"name": "Korea",
@@ -1010,7 +1009,6 @@
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Conqueror Storm",
 		"uniques": ["[Gold] cost of purchasing [Courthouse] buildings [-50]%",
-			"[+1] Sight <for [Siege] units>",
 			"[+1] Range <for [Siege] units> <before discovering [Dynamite]>"],
 		"cities": ["Pella","Alexandria","Halicarnassus","Parsetonium","Granicus","Carchemish","Marakanda","Gordium","Taxica","Arbela","Sardis","Cunaxa",
 			"Antioch","Ephesus","Ipsus","Side","Aneyra","Nisibis","Susia","Memphis","Bactra","Gaugamela","Pura","Gaza","Persepolis","Athens","Sparta"],
@@ -1043,7 +1041,7 @@
 		"favoredReligion": "Catholicism",
 		"uniqueName": "La Reforma",
 		"uniques": ["[+2 Happiness] per [1] social policies adopted",
-			"[+100]% Production when constructing [National] wonders [in all cities]"],
+			"[+50]% Production when constructing [National] wonders [in all cities]"],
 		"cities": ["Mexico city", "Guadalajara","Monterrey","Puebla", "Tijuana","Culíacán","León","Chihuahua","Ciudad Juárez","Toluca",
 			"Saltillo","Oaxaca","Querétaro","Aguascalientes","La Laz","Mexicali","Veracruz","Mérida","Chetumal"],
 		"spyNames": ["Miguel", "Emiliano", "Lázaro", "Agustín", "Manuel", "Peréz", "Valentín", "Guadalupe", "Vicente", "López"]
@@ -1141,9 +1139,9 @@
 		"innerColor": [255, 201, 200],
 		"favoredReligion": "Zoroastrianism",
 		"uniqueName": "Achaemened Might",
-		"uniques": ["Upon capturing a city, receive [5] times its [Culture] production as [Golden Age points] immediately",
-			"[+10]% Strength <for [All] units> <during a Golden Age>",
-			"Comment [All military units gain +2 XP per turn during a Golden Age]"]
+		"uniques": ["[+50]% Golden Age length",
+			"Upon capturing a city, receive [5] times its [Culture] production as [Golden Age points] immediately",
+			"[+10]% Strength <for [All] units> <during a Golden Age>"]
 		"cities": ["Persepolis","Parsagadae","Susa","Ecbatana","Tarsus","Gordium","Bactra","Sardis","Ergili","Dariushkabir",
 			"Ghulaman","Zohak","Istakhr","Jinjan","Borazjan","Herat","Dakyanus","Bampur","Turengtepe","Rey","Shiraz",
 			"Thuspa","Hasanlu","Gabae","Merv","Behistun","Kandahar","Altintepe","Bunyan","Charsadda","Uratyube",
@@ -1726,8 +1724,7 @@
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Canoe Sailors",
 		"uniques": ["Comment [Embarked units withdraws before melee combat]",
-			"[+2] Movement <for [Embarked] units>",
-			"[+2 Food, +1 Faith] from every [Atoll]"],
+			"[+2] Movement <for [Embarked] units>"],
 		"cities": ["Boriken","Quisqueya","Xamayca","Cuba","Bahama","Guanasa","Cautio","Guanabo","Inagua","Trono de Enriquillo","Anigua","Adamaney",
 			"Amona","Ciquey","Siqueuo","Cairiani","Amonana","Bimini","Jumeto","Baaruco","Yucayoinequa","Caycos","Guaticabon"],
 		"spyNames": ["Anacaona", "Caonabo", "Hatuey", "Enriquillo", "Guacaraganíx", "Guarionex", "Abey", "Brizuela", "Hayuya", "Jumacao"]
@@ -1747,7 +1744,7 @@
 		"attacked": "This not a trouble to our people. They will fight at the end!",
 		"denounced": "You definitely need a lesson.",
 		"defeated": "Monster! I curse you! I curse all your generation line!",
-		"introduction": "Greetings, I'm Cunhambebe, Chieftain of Tamoios. You are welcome in our home.",
+		"introduction": "Greetings, I'm Cunhambebe, Chieftain of Tamoyos. You are welcome in our home.",
 
 		"neutralHello": "Welcome.",
 		"hateHello": "What do YOU want?",
@@ -1759,8 +1756,8 @@
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Yperoig Peace",
 		"uniques": ["[-50]% Unhappiness from [Population] [in all cities] <during We Love The King Day>"],
-		"cities": ["Yperoig","Tamoio","Tupinambá","Tremembê","Tabajara","Caeté","Tupiniquim","Aimorê",
-			"Temiminó","Guarani","Mawé","Munduruku","Juruna","Arikém","Ramaráma","Awetí","Mondé","Tuparí"]
+		"cities": ["Yperoig","Uruçumirim","Cairuçu","Ariró","Paranapecu","Maracajás"],
+		"spyNames": ["Aimberê", "Pindobuçú", "Koakira", "Araraí"]
 	},
 	{
 		"name": "Venice",
