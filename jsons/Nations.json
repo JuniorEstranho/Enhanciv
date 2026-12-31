@@ -1553,8 +1553,8 @@
 		"innerColor": [249, 247, 3],
 		"favoredReligion": "Protestantism",
 		"uniqueName": "Nobel Prize",
-		"uniques": ["When declaring friendship, both parties gain a [10]% boost to great person generation",
-			"Gain [90] Influence with a [Great Person] gift to a City-State"],
+		"uniques": ["Gain [90] Influence with a [Great Person] gift to a City-State",
+			"When declaring friendship, both parties gain a [10]% boost to great person generation"],
 		"cities":  ["Stockholm","Sigtuna","Helsinki","Birka","Uppsala","Gothenburg","Turku","Malmö","Linköping","Kalmar","Skara","Västerås","Jönköping",
 			"Visby","Falun","Norrköping","Gävle","Halmstad","Karlskrona","Hudiksvall","Örebro","Umeå","Karlstad",
 			"Helsingborg","Härnösand","Vadstena","Lund","Västervik","Enköping","Skövde","Eskilstuna","Luleå","Lidköping", 
@@ -1737,14 +1737,14 @@
 		"preferredVictoryType": "Cultural",
 		"personality": "Cunhambebe",
 
-		"startIntroPart1": "",
-		"startIntroPart2": "",
+		"startIntroPart1": "Great Warrior Cunhambebe, Chieftain of Tamoyos, Great leader of Tamoyos Confederation! Before called Brazil theses lands are call Pindorama, home of various tribes, various tongues and cultures. When the Portugueses arrived, many of our brothers has enslaved and murdered, we loses most of our lands. After so many struggles, in the Guanabara bay, we created the grand tupi tribes alliance, the Tamoyo Confederation. Our alliance fighted against to colonial offensives and safeguard our lands, culture and traditions until the colonial scourge come back to haunt us.",
+		"startIntroPart2": "O Cunhambebe, we need revenge our ancestors. Our Pindorama need reborn with grace and power. Our braves warriors are prepared to ate every enemy on our way! But you have all to destroy them? The Pindorama will reborn bigger than the past? You can survive to the test of time?",
 
-		"declaringWar": "I don't wanna hear your lies again - you will die!",
-		"attacked": "This not a trouble to our people. They will fight at the end!",
-		"denounced": "You definitely need a lesson.",
-		"defeated": "Monster! I curse you! I curse all your generation line!",
-		"introduction": "Greetings, I'm Cunhambebe, Chieftain of Tamoyos. You are welcome in our home.",
+		"declaringWar": "You will feel our wrath. house by house, we will burn everything!",
+		"attacked": "We under attack!? We will ate your foes!",
+		"denounced": "All tribes chieftains into Tamoyo confederation will known this!",
+		"defeated": "With this humiliation death I will prophecy my powerful curse... I curse all your generation as will live in our lands!",
+		"introduction": "Who dares approach the chieftain of Tamoyos? Do you think you can walk across our lands?",
 
 		"neutralHello": "Welcome.",
 		"hateHello": "What do YOU want?",
@@ -1756,8 +1756,10 @@
 		"favoredReligion": "Catholicism",
 		"uniqueName": "Yperoig Peace",
 		"uniques": ["[-50]% Unhappiness from [Population] [in all cities] <during We Love The King Day>"],
-		"cities": ["Yperoig","Uruçumirim","Cairuçu","Ariró","Paranapecu","Maracajás"],
-		"spyNames": ["Aimberê", "Pindobuçú", "Koakira", "Araraí"]
+		"cities": ["Yperoig","Ubátyba","Uruçumirim","Cairuçu","Ariró River","Paranapecu","Maracajás","Ybyrá","Piratyoca",
+			"Potirendaba","Itanhaém River","Jaguariúna","Ipaum Guaçu","Mambucaba","Paraty","Karióka",
+			"Caraguatatuba","São Sebastião","São Lourenço","São Barnabé","São Pedro da Aldeia"],
+		"spyNames": ["Aimberê", "Pindobuçú", "Koakira", "Araraí", "Tibiriçá", "Yara", "Arariboia", "Tupã", "Sepé", "Camarão"]
 	},
 	{
 		"name": "Venice",
