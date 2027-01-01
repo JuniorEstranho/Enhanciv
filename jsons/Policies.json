@@ -218,9 +218,7 @@
                 "name": "Honor Complete",
                 "uniques": [
                     "Earn [10]% of killed [Military] unit's [Strength] as [Gold]",
-                    "May buy [Barracks] buildings with [Faith] [in all cities in which the majority religion is a major religion]",
-                    "May buy [Armory] buildings with [Faith] [in all cities in which the majority religion is a major religion]",
-                    "May buy [Military Academy] buildings with [Faith] [in all cities in which the majority religion is a major religion]",
+                    "Upon capturing a city, receive [5] times its [Culture] production as [Golden Age points] immediately",
                     "Get the leader title of [[leaderName] the Great]"
                 ]
             }
@@ -262,7 +260,7 @@
                 "uniques": [
                     "[Faith] cost of purchasing [Missionary] units [-20]%",
                     "[Faith] cost of purchasing [Inquisitor] units [-20]%",
-                    "Comment [[Great Prophet] units may enter in Foreign Land without open borders (if [Religious] Victory is enabled)]",
+                    "Comment [[Great Prophet] units may enter in foreign land without open borders (if [Religious] Victory is enabled)]",
                     "[Great Prophet] units gain the [Pilgrim] promotion <when [Religious] Victory is enabled> <hidden from users>"
                     ],
                 "row": 1,
@@ -279,8 +277,8 @@
             {
                 "name": "Reformation",
                 "uniques": [
-                    "[-25]% Faith cost of generating Great Prophet equivalents",
-                    "[Faith] cost of purchasing [Great Prophet] units [-25]%"
+                    "[-20]% Faith cost of generating Great Prophet equivalents",
+                    "[Faith] cost of purchasing [Great Prophet] units [-20]%"
                 ],
                 "requires": ["Organized Religion"],
                 "row": 2,
@@ -297,8 +295,8 @@
             {
                 "name": "Piety Complete",
                 "uniques": [
-                    "[+50]% Natural religion spread [in foreign cities]",
-                    "[+50]% Natural religion spread [in foreign cities] <in [Open Borders] cities>",
+                    "[+66]% Natural religion spread [in foreign cities]",
+                    "[+66]% Natural religion spread [in foreign cities] <in [Open Borders] cities>",
                     "Triggers the following global alert: [A foreign religion will be spread more faster!]",
                     "Get the leader title of [[leaderName] the Pious]"
                 ]
@@ -326,11 +324,11 @@
             {
                 "name": "Cultural Centers",
                 "uniques": [
-                    "[+50]% Production when constructing [Monument] buildings [in all cities]",
                     "[+50]% Production when constructing [Amphitheater] buildings [in all cities]",
                     "[+50]% Production when constructing [Opera House] buildings [in all cities]",
                     "[+50]% Production when constructing [Museum] buildings [in all cities]",
-                    "[+50]% Production when constructing [Broadcast Tower] buildings [in all cities]"
+                    "[+50]% Production when constructing [Broadcast Tower] buildings [in all cities]",
+                    "[+50]% Production when constructing [Person Guild] buildings [in all cities]",
                 ],
                 "row": 1,
                 "column": 2
@@ -339,7 +337,6 @@
                 "name": "Fine Arts",
                 "uniques": [
                     "[50]% of excess happiness converted to [Culture]",
-                    "[+50]% Production when constructing [Person Guild] buildings [in all cities]",
                     "[-50]% weight to this choice for AI decisions"
                 ],
                 "row": 1,
@@ -369,11 +366,11 @@
             {
                 "name": "Cultural Exchange",
                 "uniques": [
-                    "[+1 Happiness] from every [Monument]",
                     "[+1 Happiness] from every [Amphitheater]",
                     "[+1 Happiness] from every [Opera House]",
                     "[+1 Happiness] from every [Museum]",
-                    "[+1 Happiness] from every [Broadcast Tower]"
+                    "[+1 Happiness] from every [Broadcast Tower]",
+                    "[+2 Happiness] from every [Person Guild]"
                 ],
                 "requires": ["Flourishing of the Arts"],
                 "row": 3,
@@ -473,7 +470,7 @@
         },
         "uniques": ["[+1] Movement <for [Water] units>",
             "[+1] Sight <for [Water] units>",
-            "[+50]% weight to this choice for AI decisions <when number of [[Coastal] Cities] is more than [5]>",
+            "[+50]% weight to this choice for AI decisions <when number of [[Coastal] Cities] is more than [4]>",
             "[+100]% weight to this choice for AI decisions <when number of [[Coastal] Cities] is more than [8]>"
         ],
         "policies": [
@@ -554,8 +551,7 @@
             {
                 "name": "Mercenary Army",
                 "uniques": [
-                    "May buy [Landsknecht] units with [Gold] [in all cities]",
-                    "[-25]% maintenance costs <for [Mercenary Unit] units>",
+                    "May buy [Landsknecht] units with [Gold] [in all cities]"
                 ],
                 "row": 1,
                 "column": 2
@@ -668,7 +664,7 @@
             {
                 "name": "Rationalism Complete",
                 "uniques": [
-                    "Free Technology",
+                    "[2] Free Technologies",
                     "May buy [Great Scientist] units for [1000] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([500]) <starting from the [Industrial era]>",
                     "Get the leader title of [[leaderName] the Wise]"
                 ]
@@ -714,9 +710,10 @@
                 "column": 5
             },
             {
-                "name": "Free Speech",
+                "name": "Volunteer Army",
                 "uniques": [
-                    "[6] free [Foreign Legion] units appear"
+                    "[6] free [Foreign Legion] units appear",
+                    "[6] units cost no maintenance"
                 ], // changed
                 "requires": ["Constitution"],
                 "row": 2,
